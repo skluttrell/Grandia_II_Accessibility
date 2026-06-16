@@ -1,0 +1,23 @@
+# Python
+tools/venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# CMake / MSVC build output
+mod/build/
+*.user
+*.suo
+.vs/
+
+# Tool output logs (scratch files, not source)
+tools/*_output*.txt
+
+# Claude Code session files
+.claude/
+
+# Scratch / personal notes
+resume.txt
+store-steam-link.txt
+sample_key_bindings.txt
+grandia_II_text_markers.txt

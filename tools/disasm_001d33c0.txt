@@ -1,0 +1,60 @@
+Disassembly of grandia2.exe fn=0x001d33c0
+gameBase=0x90000  target=0x2633c0
+========================================================================
+         0x2633c0 (0x001d33c0)  push     ebx
+         0x2633c1 (0x001d33c1)  mov      ebx, esp
+         0x2633c3 (0x001d33c3)  sub      esp, 8
+         0x2633c6 (0x001d33c6)  and      esp, 0xfffffff8
+         0x2633c9 (0x001d33c9)  add      esp, 4
+         0x2633cc (0x001d33cc)  push     ebp
+[MEM ]   0x2633cd (0x001d33cd)  mov      ebp, dword ptr [ebx + 4]
+         0x2633d0 (0x001d33d0)  mov      dword ptr [esp + 4], ebp
+         0x2633d4 (0x001d33d4)  mov      ebp, esp
+         0x2633d6 (0x001d33d6)  sub      esp, 0x10
+[GLB ]   0x2633d9 (0x001d33d9)  mov      edx, dword ptr [0x6bbb4c]
+         0x2633df (0x001d33df)  push     esi
+         0x2633e0 (0x001d33e0)  push     edi
+         0x2633e1 (0x001d33e1)  mov      edi, ecx
+         0x2633e3 (0x001d33e3)  xor      ecx, ecx
+         0x2633e5 (0x001d33e5)  mov      dword ptr [ebp - 0x10], edi
+         0x2633e8 (0x001d33e8)  mov      dword ptr [ebp - 4], ecx
+[MEM ]   0x2633eb (0x001d33eb)  nop      dword ptr [eax + eax]
+[GLB ]   0x2633f0 (0x001d33f0)  mov      dword ptr [0x6bbb4c], edi
+         0x2633f6 (0x001d33f6)  xor      esi, esi
+[MEM ]   0x2633f8 (0x001d33f8)  mov      edi, dword ptr [edi + 4]
+         0x2633fb (0x001d33fb)  mov      eax, 1
+         0x263400 (0x001d3400)  mov      dword ptr [ebp - 0xc], ecx
+         0x263403 (0x001d3403)  mov      dword ptr [ebp - 8], edx
+         0x263406 (0x001d3406)  test     edi, edi
+         0x263408 (0x001d3408)  je       0x263426
+[MEM ]   0x26340a (0x001d340a)  nop      word ptr [eax + eax]
+         0x263410 (0x001d3410)  test     eax, eax
+         0x263412 (0x001d3412)  jle      0x263420
+         0x263414 (0x001d3414)  mov      ecx, esi
+[CALL]   0x263416 (0x001d3416)  call     0x2e4900  -> grandia2.exe+0x254900
+         0x26341b (0x001d341b)  inc      esi
+         0x26341c (0x001d341c)  cmp      esi, edi
+         0x26341e (0x001d341e)  jb       0x263410
+         0x263420 (0x001d3420)  mov      ecx, dword ptr [ebp - 4]
+         0x263423 (0x001d3423)  mov      edx, dword ptr [ebp - 8]
+[GLB ]   0x263426 (0x001d3426)  cmp      dword ptr [0x6bbb5c], 0
+[GLB ]   0x26342d (0x001d342d)  mov      dword ptr [0x6bbb4c], edx
+         0x263433 (0x001d3433)  jne      0x263462
+[GLB ]   0x263435 (0x001d3435)  cmp      dword ptr [0x6bbb60], 0
+         0x26343c (0x001d343c)  jne      0x263462
+[GLB ]   0x26343e (0x001d343e)  cmp      dword ptr [0x6bbb64], 0
+         0x263445 (0x001d3445)  jne      0x263462
+         0x263447 (0x001d3447)  inc      ecx
+         0x263448 (0x001d3448)  mov      dword ptr [ebp - 4], ecx
+         0x26344b (0x001d344b)  cmp      eax, -1
+         0x26344e (0x001d344e)  jne      0x263465
+         0x263450 (0x001d3450)  cmp      dword ptr [ebp - 0xc], 0xa
+         0x263454 (0x001d3454)  mov      edi, dword ptr [ebp - 0x10]
+         0x263457 (0x001d3457)  jl       0x2633f0
+         0x263459 (0x001d3459)  pop      edi
+         0x26345a (0x001d345a)  pop      esi
+         0x26345b (0x001d345b)  mov      esp, ebp
+         0x26345d (0x001d345d)  pop      ebp
+         0x26345e (0x001d345e)  mov      esp, ebx
+         0x263460 (0x001d3460)  pop      ebx
+[RET ]   0x263461 (0x001d3461)  ret      
