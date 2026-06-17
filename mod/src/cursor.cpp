@@ -4,11 +4,10 @@
 
 // ── Confirmed stable addresses (ASLR disabled, gameBase=0x90000) ─────────────
 
-static const DWORD CURSOR_ADDR       = 0x005fc27c;  // RVA 0x56c27c
-static const DWORD SCREEN_STATE_ADDR = 0x007a6068;  // RVA 0x716068 — 0 during loading
-static const DWORD DIALOG_ADDR       = 0x005fa670;  // RVA 0x56a670
-
-static const DWORD DIALOG_EXIT_YESNO = 28;  // specific value when Exit Yes/No is open
+static const DWORD CURSOR_ADDR = 0x005fc27c;  // RVA 0x56c27c
+static const DWORD WATCH_ADDR  = 0x007a6068;  // RVA 0x716068; frame counter:
+                                               //   active (incrementing) on title menu
+                                               //   frozen (constant) while dialog is open
 
 // ── Label maps ───────────────────────────────────────────────────────────────
 
@@ -21,26 +20,55 @@ static HANDLE        s_thread  = nullptr;
 static volatile LONG s_running = 0;
 
 static DWORD WINAPI poll_thread(LPVOID) {
-    DWORD last_cursor = 0xFFFFFFFFu;
+    DWORD last_cursor = *reinterpret_cast<volatile DWORD*>(CURSOR_ADDR);
+    DWORD last_watch  = *reinterpret_cast<volatile DWORD*>(WATCH_ADDR);
+    DWORD raw_prev    = last_cursor;
+    bool  in_dialog   = false;
+    bool  menu_active = false;
 
     while (InterlockedCompareExchange(&s_running, 1, 1)) {
-        DWORD screen = *reinterpret_cast<volatile DWORD*>(SCREEN_STATE_ADDR);
-        DWORD dialog = *reinterpret_cast<volatile DWORD*>(DIALOG_ADDR);
-        DWORD cursor = *reinterpret_cast<volatile DWORD*>(CURSOR_ADDR);
+        DWORD cursor     = *reinterpret_cast<volatile DWORD*>(CURSOR_ADDR);
+        DWORD watch      = *reinterpret_cast<volatile DWORD*>(WATCH_ADDR);
+        bool  watch_moved = (watch != last_watch);
 
-        // screen == 0 is the loading screen.  Track cursor silently so the
-        // sentinel never fires on a stale value when the menu first appears.
-        if (screen == 0) {
-            last_cursor = cursor;
-            Sleep(50);
-            continue;
+        if (!menu_active) {
+            if (cursor != last_cursor) {
+                menu_active = true;
+            } else {
+                raw_prev    = cursor;
+                last_watch  = watch;
+                last_cursor = cursor;
+                Sleep(50);
+                continue;
+            }
         }
 
+        // cursor=2 (Exit) can only appear on the title menu.
+        if (cursor == 2) {
+            in_dialog = false;
+        }
+        // Dialog open: cursor left Exit(2) while the frame counter did NOT move.
+        // Normal title navigation from Exit always accompanies a counter tick;
+        // opening the dialog freezes the counter.
+        else if (!in_dialog && raw_prev == 2 && !watch_moved) {
+            in_dialog   = true;
+            last_cursor = 0xFFFFFFFFu;
+        }
+
+        // Dialog close: counter resumes ticking while we are in dialog mode.
+        if (in_dialog && watch_moved) {
+            in_dialog   = false;
+            last_cursor = 0xFFFFFFFFu;
+        }
+
+        raw_prev   = cursor;
+        last_watch = watch;
+
         if (cursor != last_cursor) {
-            if (dialog == DIALOG_EXIT_YESNO && cursor < ARRAYSIZE(YESNO_LABELS)) {
+            if (in_dialog && cursor < ARRAYSIZE(YESNO_LABELS)) {
                 tts_speak(YESNO_LABELS[cursor]);
                 last_cursor = cursor;
-            } else if (cursor < ARRAYSIZE(TITLE_LABELS)) {
+            } else if (!in_dialog && cursor < ARRAYSIZE(TITLE_LABELS)) {
                 tts_speak(TITLE_LABELS[cursor]);
                 last_cursor = cursor;
             }
