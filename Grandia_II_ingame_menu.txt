@@ -1,0 +1,29 @@
+Purple game menu with character stats and items.
+
+Top left:
+A rectangular box with a portrait of a brown‑haired character wearing a red scarf and green headgear.
+To the right of the portrait, white numbers and colored labels:
+HP 454 (HP in red)
+MP 56 (MP in blue)
+SP 78 (SP in green)
+
+Center:
+A circular menu with a brown sack icon in the middle and several small icons around it:
+Two crossed swords
+A red shield with a yellow cross
+A chain
+A book or tablet
+A gear
+A sun‑like symbol
+
+Right side:
+A gold‑framed box titled:
+Items
+Inside it lists:
+Special Coins 100 SC
+Magic Coins 50 MC
+Gold 200 G
+
+Bottom:
+A long gold‑framed bar with text:
+WITT FOREST PATH

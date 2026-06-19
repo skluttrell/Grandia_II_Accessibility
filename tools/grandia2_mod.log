@@ -1,0 +1,393 @@
+
+=== SESSION START 2026-06-18 09:36:18 ===
+[      0ms] INIT title=0 slot=0 slot_count=0 slot_ready=0 lg_state=0 lg_screen=0
+[   4890ms] CHANGE title=1 slot=0 slot_count=0 slot_ready=0 lg_state=0 lg_screen=65536  [warmed=0 zero_polls=0 confirmed=0]
+[   4890ms] TTS [title] "Load Game"
+[   5015ms] LGSTATE zero poll=1 warmed=0 confirmed=0
+[   5078ms] LGSTATE zero poll=2 warmed=0 confirmed=0
+[   5125ms] LGSTATE zero poll=3 warmed=0 confirmed=0
+[   5172ms] LGSTATE zero poll=4 warmed=0 confirmed=0
+[   5234ms] LGSTATE zero poll=5 warmed=0 confirmed=0
+[   5281ms] LGSTATE zero poll=6 warmed=0 confirmed=0
+[   5328ms] LGSTATE zero poll=7 warmed=0 confirmed=0
+[   5375ms] LGSTATE zero poll=8 warmed=0 confirmed=0
+[   5437ms] LGSTATE zero poll=9 warmed=0 confirmed=0
+[   5484ms] LGSTATE zero poll=10 warmed=0 confirmed=0
+[   5531ms] LGSTATE zero poll=11 warmed=0 confirmed=0
+[   5578ms] LGSTATE zero poll=12 warmed=0 confirmed=0
+[   5625ms] LGSTATE zero poll=13 warmed=0 confirmed=0
+[   5687ms] LGSTATE zero poll=14 warmed=0 confirmed=0
+[   5734ms] LGSTATE zero poll=15 warmed=0 confirmed=0
+[   5781ms] LGSTATE zero poll=16 warmed=0 confirmed=0
+[   5828ms] LGSTATE zero poll=17 warmed=0 confirmed=0
+[   5890ms] LGSTATE zero poll=18 warmed=0 confirmed=0
+[   5937ms] LGSTATE zero poll=19 warmed=0 confirmed=0
+[   5984ms] LGSTATE zero poll=20 warmed=0 confirmed=0
+[   6031ms] LGSTATE zero poll=21 warmed=0 confirmed=0
+[   6093ms] LGSTATE zero poll=22 warmed=0 confirmed=0
+[   6140ms] LGSTATE zero poll=23 warmed=0 confirmed=0
+[   6187ms] LGSTATE zero poll=24 warmed=0 confirmed=0
+[   6234ms] LGSTATE zero poll=25 warmed=0 confirmed=0
+[   6297ms] LGSTATE zero poll=26 warmed=0 confirmed=0
+[   6343ms] LGSTATE zero poll=27 warmed=0 confirmed=0
+[   6390ms] LGSTATE zero poll=28 warmed=0 confirmed=0
+[   6437ms] LGSTATE zero poll=29 warmed=0 confirmed=0
+[   6500ms] LGSTATE zero poll=30 warmed=0 confirmed=0
+[   6547ms] LGSTATE zero poll=31 warmed=0 confirmed=0
+[   6593ms] LGSTATE zero poll=32 warmed=0 confirmed=0
+[   6640ms] LGSTATE zero poll=33 warmed=0 confirmed=0
+[   6687ms] LGSTATE zero poll=34 warmed=0 confirmed=0
+[   6750ms] LGSTATE zero poll=35 warmed=0 confirmed=0
+[   6797ms] LGSTATE zero poll=36 warmed=0 confirmed=0
+[   6843ms] LGSTATE zero poll=37 warmed=0 confirmed=0
+[   6890ms] LGSTATE zero poll=38 warmed=0 confirmed=0
+[   6953ms] LGSTATE zero poll=39 warmed=0 confirmed=0
+[   7000ms] LGSTATE zero poll=40 warmed=0 confirmed=0
+[   7047ms] LGSTATE zero poll=41 warmed=0 confirmed=0
+[   7093ms] LGSTATE zero poll=42 warmed=0 confirmed=0
+[   7156ms] LGSTATE zero poll=43 warmed=0 confirmed=0
+[   7203ms] LGSTATE zero poll=44 warmed=0 confirmed=0
+[   7250ms] LGSTATE zero poll=45 warmed=0 confirmed=0
+[   7297ms] LGSTATE zero poll=46 warmed=0 confirmed=0
+[   7343ms] LGSTATE zero poll=47 warmed=0 confirmed=0
+[   7406ms] LGSTATE zero poll=48 warmed=0 confirmed=0
+[   7453ms] LGSTATE zero poll=49 warmed=0 confirmed=0
+[   7500ms] LGSTATE zero poll=50 warmed=0 confirmed=0
+[   7547ms] LGSTATE zero poll=51 warmed=0 confirmed=0
+[   7609ms] LGSTATE zero poll=52 warmed=0 confirmed=0
+[   7656ms] LGSTATE zero poll=53 warmed=0 confirmed=0
+[   7703ms] LGSTATE zero poll=54 warmed=0 confirmed=0
+[   7750ms] LGSTATE zero poll=55 warmed=0 confirmed=0
+[   7812ms] LGSTATE zero poll=56 warmed=0 confirmed=0
+[   7859ms] LGSTATE zero poll=57 warmed=0 confirmed=0
+[   7906ms] LGSTATE zero poll=58 warmed=0 confirmed=0
+[   7953ms] LGSTATE zero poll=59 warmed=0 confirmed=0
+[   8015ms] LGSTATE zero poll=60 warmed=0 confirmed=0
+[   8062ms] LGSTATE zero poll=61 warmed=0 confirmed=0
+[   8109ms] LGSTATE zero poll=62 warmed=0 confirmed=0
+[   8156ms] LGSTATE zero poll=63 warmed=0 confirmed=0
+[   8218ms] LGSTATE zero poll=64 warmed=0 confirmed=0
+[   8265ms] LGSTATE zero poll=65 warmed=0 confirmed=0
+[   8312ms] LGSTATE zero poll=66 warmed=0 confirmed=0
+[   8359ms] LGSTATE zero poll=67 warmed=0 confirmed=0
+[   8406ms] LGSTATE zero poll=68 warmed=0 confirmed=0
+[   8468ms] LGSTATE zero poll=69 warmed=0 confirmed=0
+[   8515ms] LGSTATE zero poll=70 warmed=0 confirmed=0
+[   8562ms] LGSTATE zero poll=71 warmed=0 confirmed=0
+[   8609ms] LGSTATE zero poll=72 warmed=0 confirmed=0
+[   8672ms] LGSTATE zero poll=73 warmed=0 confirmed=0
+[   8718ms] LGSTATE zero poll=74 warmed=0 confirmed=0
+[   8765ms] LGSTATE zero poll=75 warmed=0 confirmed=0
+[   8812ms] LGSTATE zero poll=76 warmed=0 confirmed=0
+[   8875ms] LGSTATE zero poll=77 warmed=0 confirmed=0
+[   8922ms] LGSTATE zero poll=78 warmed=0 confirmed=0
+[   8968ms] LGSTATE zero poll=79 warmed=0 confirmed=0
+[   9015ms] LGSTATE zero poll=80 warmed=0 confirmed=0
+[   9078ms] LGSTATE zero poll=81 warmed=0 confirmed=0
+[   9125ms] LGSTATE zero poll=82 warmed=0 confirmed=0
+[   9172ms] LGSTATE zero poll=83 warmed=0 confirmed=0
+[   9218ms] LGSTATE zero poll=84 warmed=0 confirmed=0
+[   9281ms] LGSTATE zero poll=85 warmed=0 confirmed=0
+[   9328ms] LGSTATE zero poll=86 warmed=0 confirmed=0
+[   9375ms] LGSTATE zero poll=87 warmed=0 confirmed=0
+[   9422ms] LGSTATE zero poll=88 warmed=0 confirmed=0
+[   9484ms] LGSTATE zero poll=89 warmed=0 confirmed=0
+[   9531ms] LGSTATE zero poll=90 warmed=0 confirmed=0
+[   9578ms] LGSTATE zero poll=91 warmed=0 confirmed=0
+[   9625ms] LGSTATE zero poll=92 warmed=0 confirmed=0
+[   9687ms] LGSTATE zero poll=93 warmed=0 confirmed=0
+[   9734ms] LGSTATE zero poll=94 warmed=0 confirmed=0
+[   9781ms] LGSTATE zero poll=95 warmed=0 confirmed=0
+[   9828ms] LGSTATE zero poll=96 warmed=0 confirmed=0
+[   9875ms] LGSTATE zero poll=97 warmed=0 confirmed=0
+[   9937ms] LGSTATE zero poll=98 warmed=0 confirmed=0
+[   9984ms] LGSTATE zero poll=99 warmed=0 confirmed=0
+[  10031ms] LGSTATE zero poll=100 warmed=0 confirmed=0
+[  10078ms] LGSTATE zero poll=101 warmed=0 confirmed=0
+[  10140ms] LGSTATE zero poll=102 warmed=0 confirmed=0
+[  10187ms] LGSTATE zero poll=103 warmed=0 confirmed=0
+[  10234ms] LGSTATE zero poll=104 warmed=0 confirmed=0
+[  10281ms] LGSTATE zero poll=105 warmed=0 confirmed=0
+[  10343ms] LGSTATE zero poll=106 warmed=0 confirmed=0
+[  10390ms] LGSTATE zero poll=107 warmed=0 confirmed=0
+[  10437ms] LGSTATE zero poll=108 warmed=0 confirmed=0
+[  10484ms] LGSTATE zero poll=109 warmed=0 confirmed=0
+[  10547ms] LGSTATE zero poll=110 warmed=0 confirmed=0
+[  10593ms] LGSTATE zero poll=111 warmed=0 confirmed=0
+[  10640ms] LGSTATE zero poll=112 warmed=0 confirmed=0
+[  10687ms] LGSTATE zero poll=113 warmed=0 confirmed=0
+[  10750ms] LGSTATE zero poll=114 warmed=0 confirmed=0
+[  10797ms] LGSTATE zero poll=115 warmed=0 confirmed=0
+[  10843ms] LGSTATE zero poll=116 warmed=0 confirmed=0
+[  10890ms] LGSTATE zero poll=117 warmed=0 confirmed=0
+[  10937ms] LGSTATE zero poll=118 warmed=0 confirmed=0
+[  11000ms] LGSTATE zero poll=119 warmed=0 confirmed=0
+[  11047ms] LGSTATE zero poll=120 warmed=0 confirmed=0
+[  11093ms] LGSTATE zero poll=121 warmed=0 confirmed=0
+[  11140ms] LGSTATE zero poll=122 warmed=0 confirmed=0
+[  11203ms] LGSTATE zero poll=123 warmed=0 confirmed=0
+[  11250ms] LGSTATE zero poll=124 warmed=0 confirmed=0
+[  11297ms] LGSTATE zero poll=125 warmed=0 confirmed=0
+[  11343ms] LGSTATE zero poll=126 warmed=0 confirmed=0
+[  11406ms] LGSTATE zero poll=127 warmed=0 confirmed=0
+[  11453ms] LGSTATE zero poll=128 warmed=0 confirmed=0
+[  11500ms] LGSTATE zero poll=129 warmed=0 confirmed=0
+[  11547ms] LGSTATE zero poll=130 warmed=0 confirmed=0
+[  11609ms] LGSTATE zero poll=131 warmed=0 confirmed=0
+[  11656ms] LGSTATE zero poll=132 warmed=0 confirmed=0
+[  11703ms] LGSTATE zero poll=133 warmed=0 confirmed=0
+[  11750ms] LGSTATE zero poll=134 warmed=0 confirmed=0
+[  11812ms] LGSTATE zero poll=135 warmed=0 confirmed=0
+[  11859ms] LGSTATE zero poll=136 warmed=0 confirmed=0
+[  11906ms] LGSTATE zero poll=137 warmed=0 confirmed=0
+[  11953ms] LGSTATE zero poll=138 warmed=0 confirmed=0
+[  12000ms] LGSTATE zero poll=139 warmed=0 confirmed=0
+[  12062ms] LGSTATE zero poll=140 warmed=0 confirmed=0
+[  12109ms] LGSTATE zero poll=141 warmed=0 confirmed=0
+[  12156ms] LGSTATE zero poll=142 warmed=0 confirmed=0
+[  12203ms] LGSTATE zero poll=143 warmed=0 confirmed=0
+[  12265ms] LGSTATE zero poll=144 warmed=0 confirmed=0
+[  12312ms] LGSTATE zero poll=145 warmed=0 confirmed=0
+[  12359ms] LGSTATE zero poll=146 warmed=0 confirmed=0
+[  12406ms] LGSTATE zero poll=147 warmed=0 confirmed=0
+[  12468ms] LGSTATE zero poll=148 warmed=0 confirmed=0
+[  12515ms] LGSTATE zero poll=149 warmed=0 confirmed=0
+[  12562ms] LGSTATE zero poll=150 warmed=0 confirmed=0
+[  12609ms] LGSTATE zero poll=151 warmed=0 confirmed=0
+[  12656ms] LGSTATE zero poll=152 warmed=0 confirmed=0
+[  12718ms] LGSTATE zero poll=153 warmed=0 confirmed=0
+[  12765ms] LGSTATE zero poll=154 warmed=0 confirmed=0
+[  12812ms] LGSTATE zero poll=155 warmed=0 confirmed=0
+[  12859ms] LGSTATE zero poll=156 warmed=0 confirmed=0
+[  12922ms] LGSTATE zero poll=157 warmed=0 confirmed=0
+[  12968ms] LGSTATE zero poll=158 warmed=0 confirmed=0
+[  13015ms] LGSTATE zero poll=159 warmed=0 confirmed=0
+[  13062ms] LGSTATE zero poll=160 warmed=0 confirmed=0
+[  13125ms] LGSTATE zero poll=161 warmed=0 confirmed=0
+[  13172ms] LGSTATE zero poll=162 warmed=0 confirmed=0
+[  13218ms] LGSTATE zero poll=163 warmed=0 confirmed=0
+[  13265ms] LGSTATE zero poll=164 warmed=0 confirmed=0
+[  13328ms] LGSTATE zero poll=165 warmed=0 confirmed=0
+[  13375ms] LGSTATE zero poll=166 warmed=0 confirmed=0
+[  13422ms] LGSTATE zero poll=167 warmed=0 confirmed=0
+[  13468ms] LGSTATE zero poll=168 warmed=0 confirmed=0
+[  13531ms] LGSTATE zero poll=169 warmed=0 confirmed=0
+[  13578ms] LGSTATE zero poll=170 warmed=0 confirmed=0
+[  13625ms] LGSTATE zero poll=171 warmed=0 confirmed=0
+[  13672ms] LGSTATE zero poll=172 warmed=0 confirmed=0
+[  13734ms] LGSTATE zero poll=173 warmed=0 confirmed=0
+[  13781ms] LGSTATE zero poll=174 warmed=0 confirmed=0
+[  13828ms] LGSTATE zero poll=175 warmed=0 confirmed=0
+[  13875ms] LGSTATE zero poll=176 warmed=0 confirmed=0
+[  13937ms] LGSTATE zero poll=177 warmed=0 confirmed=0
+[  13984ms] LGSTATE zero poll=178 warmed=0 confirmed=0
+[  14031ms] LGSTATE zero poll=179 warmed=0 confirmed=0
+[  14078ms] LGSTATE zero poll=180 warmed=0 confirmed=0
+[  14125ms] LGSTATE zero poll=181 warmed=0 confirmed=0
+[  14187ms] LGSTATE zero poll=182 warmed=0 confirmed=0
+[  14234ms] LGSTATE zero poll=183 warmed=0 confirmed=0
+[  14281ms] LGSTATE zero poll=184 warmed=0 confirmed=0
+[  14328ms] LGSTATE zero poll=185 warmed=0 confirmed=0
+[  14390ms] CHANGE title=1 slot=0 slot_count=0 slot_ready=0 lg_state=0 lg_screen=327680  [warmed=0 zero_polls=185 confirmed=0]
+[  14390ms] LGSTATE zero poll=186 warmed=0 confirmed=0
+[  14437ms] LGSTATE zero poll=187 warmed=0 confirmed=0
+[  14484ms] LGSTATE zero poll=188 warmed=0 confirmed=0
+[  14531ms] LGSTATE zero poll=189 warmed=0 confirmed=0
+[  14593ms] LGSTATE zero poll=190 warmed=0 confirmed=0
+[  14640ms] LGSTATE zero poll=191 warmed=0 confirmed=0
+[  14687ms] LGSTATE zero poll=192 warmed=0 confirmed=0
+[  14734ms] LGSTATE zero poll=193 warmed=0 confirmed=0
+[  14797ms] LGSTATE zero poll=194 warmed=0 confirmed=0
+[  14843ms] LGSTATE zero poll=195 warmed=0 confirmed=0
+[  14890ms] LGSTATE zero poll=196 warmed=0 confirmed=0
+[  14937ms] LGSTATE zero poll=197 warmed=0 confirmed=0
+[  15000ms] LGSTATE zero poll=198 warmed=0 confirmed=0
+[  15047ms] LGSTATE zero poll=199 warmed=0 confirmed=0
+[  15093ms] LGSTATE zero poll=200 warmed=0 confirmed=0
+[  15140ms] LGSTATE zero poll=201 warmed=0 confirmed=0
+[  15203ms] LGSTATE zero poll=202 warmed=0 confirmed=0
+[  15250ms] LGSTATE zero poll=203 warmed=0 confirmed=0
+[  15297ms] LGSTATE zero poll=204 warmed=0 confirmed=0
+[  15343ms] LGSTATE zero poll=205 warmed=0 confirmed=0
+[  15406ms] LGSTATE zero poll=206 warmed=0 confirmed=0
+[  15453ms] LGSTATE zero poll=207 warmed=0 confirmed=0
+[  15500ms] LGSTATE zero poll=208 warmed=0 confirmed=0
+[  15547ms] LGSTATE zero poll=209 warmed=0 confirmed=0
+[  15593ms] LGSTATE zero poll=210 warmed=0 confirmed=0
+[  15656ms] LGSTATE zero poll=211 warmed=0 confirmed=0
+[  15703ms] LGSTATE zero poll=212 warmed=0 confirmed=0
+[  15750ms] LGSTATE zero poll=213 warmed=0 confirmed=0
+[  15797ms] LGSTATE zero poll=214 warmed=0 confirmed=0
+[  15859ms] LGSTATE zero poll=215 warmed=0 confirmed=0
+[  15906ms] LGSTATE zero poll=216 warmed=0 confirmed=0
+[  15953ms] LGSTATE zero poll=217 warmed=0 confirmed=0
+[  16000ms] LGSTATE zero poll=218 warmed=0 confirmed=0
+[  16047ms] CHANGE title=1 slot=0 slot_count=0 slot_ready=0 lg_state=1 lg_screen=327680  [warmed=0 zero_polls=218 confirmed=0]
+[  16047ms] STATE lg_state returned non-zero (zero_polls=218 confirmed=0)
+[  16109ms] CHANGE title=1 slot=0 slot_count=0 slot_ready=0 lg_state=2 lg_screen=327680  [warmed=0 zero_polls=0 confirmed=0]
+[  16156ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=0 lg_state=4 lg_screen=327680  [warmed=0 zero_polls=0 confirmed=0]
+[  16156ms] TTS [cold-search] "Searching for saved games"
+[  16218ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=0 lg_state=4 lg_screen=196608  [warmed=0 zero_polls=0 confirmed=0]
+[  20265ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=0 zero_polls=0 confirmed=0]
+[  20265ms] TTS [cold-slot] "Slot 1"
+[  20281ms] STATE lg_warmed set
+[  27812ms] CHANGE title=1 slot=1 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  27812ms] TTS [nav] "Slot 2"
+[  31828ms] CHANGE title=1 slot=2 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  31828ms] TTS [nav] "Slot 3"
+[  35718ms] CHANGE title=1 slot=3 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  35718ms] TTS [nav] "Slot 4"
+[  39328ms] CHANGE title=1 slot=4 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  39328ms] TTS [nav] "Slot 5"
+[  43078ms] CHANGE title=1 slot=3 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  43078ms] TTS [nav] "Slot 4"
+[  44968ms] CHANGE title=1 slot=2 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  44968ms] TTS [nav] "Slot 3"
+[  46953ms] CHANGE title=1 slot=1 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  46953ms] TTS [nav] "Slot 2"
+[  48781ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  48781ms] TTS [nav] "Slot 1"
+[  52140ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=4 lg_screen=393216  [warmed=1 zero_polls=0 confirmed=0]
+[  52187ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=0 lg_screen=393216  [warmed=1 zero_polls=0 confirmed=0]
+[  52187ms] LGSTATE zero poll=1 warmed=1 confirmed=0
+[  52234ms] LGSTATE zero poll=2 warmed=1 confirmed=0
+[  52281ms] LGSTATE zero poll=3 warmed=1 confirmed=0
+[  52328ms] LGSTATE zero poll=4 warmed=1 confirmed=0
+[  52390ms] LGSTATE zero poll=5 warmed=1 confirmed=0
+[  52390ms] TTS [warm-search] "Searching for saved games"
+[  52406ms] STATE lg_search_confirmed set
+[  52453ms] LGSTATE zero poll=6 warmed=1 confirmed=1
+[  52500ms] LGSTATE zero poll=7 warmed=1 confirmed=1
+[  52547ms] LGSTATE zero poll=8 warmed=1 confirmed=1
+[  52609ms] LGSTATE zero poll=9 warmed=1 confirmed=1
+[  52656ms] LGSTATE zero poll=10 warmed=1 confirmed=1
+[  52703ms] LGSTATE zero poll=11 warmed=1 confirmed=1
+[  52750ms] LGSTATE zero poll=12 warmed=1 confirmed=1
+[  52812ms] LGSTATE zero poll=13 warmed=1 confirmed=1
+[  52859ms] LGSTATE zero poll=14 warmed=1 confirmed=1
+[  52906ms] LGSTATE zero poll=15 warmed=1 confirmed=1
+[  52953ms] LGSTATE zero poll=16 warmed=1 confirmed=1
+[  53015ms] LGSTATE zero poll=17 warmed=1 confirmed=1
+[  53062ms] LGSTATE zero poll=18 warmed=1 confirmed=1
+[  53109ms] LGSTATE zero poll=19 warmed=1 confirmed=1
+[  53156ms] LGSTATE zero poll=20 warmed=1 confirmed=1
+[  53218ms] LGSTATE zero poll=21 warmed=1 confirmed=1
+[  53265ms] LGSTATE zero poll=22 warmed=1 confirmed=1
+[  53312ms] LGSTATE zero poll=23 warmed=1 confirmed=1
+[  53359ms] LGSTATE zero poll=24 warmed=1 confirmed=1
+[  53422ms] LGSTATE zero poll=25 warmed=1 confirmed=1
+[  53468ms] LGSTATE zero poll=26 warmed=1 confirmed=1
+[  53515ms] LGSTATE zero poll=27 warmed=1 confirmed=1
+[  53562ms] LGSTATE zero poll=28 warmed=1 confirmed=1
+[  53609ms] LGSTATE zero poll=29 warmed=1 confirmed=1
+[  53672ms] LGSTATE zero poll=30 warmed=1 confirmed=1
+[  53718ms] LGSTATE zero poll=31 warmed=1 confirmed=1
+[  53765ms] LGSTATE zero poll=32 warmed=1 confirmed=1
+[  53812ms] LGSTATE zero poll=33 warmed=1 confirmed=1
+[  53875ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=2 lg_screen=393216  [warmed=1 zero_polls=33 confirmed=1]
+[  53875ms] STATE lg_state returned non-zero (zero_polls=33 confirmed=1)
+[  53875ms] TTS [warm-slot] "Slot 1"
+[  54343ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=4 lg_screen=65536  [warmed=1 zero_polls=0 confirmed=0]
+[  64562ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=0 lg_screen=327680  [warmed=1 zero_polls=0 confirmed=0]
+[  64562ms] LGSTATE zero poll=1 warmed=1 confirmed=0
+[  64609ms] LGSTATE zero poll=2 warmed=1 confirmed=0
+[  64656ms] LGSTATE zero poll=3 warmed=1 confirmed=0
+[  64718ms] LGSTATE zero poll=4 warmed=1 confirmed=0
+[  64765ms] LGSTATE zero poll=5 warmed=1 confirmed=0
+[  64765ms] TTS [warm-search] "Searching for saved games"
+[  64781ms] STATE lg_search_confirmed set
+[  64828ms] LGSTATE zero poll=6 warmed=1 confirmed=1
+[  64875ms] LGSTATE zero poll=7 warmed=1 confirmed=1
+[  64937ms] LGSTATE zero poll=8 warmed=1 confirmed=1
+[  64984ms] LGSTATE zero poll=9 warmed=1 confirmed=1
+[  65031ms] LGSTATE zero poll=10 warmed=1 confirmed=1
+[  65078ms] LGSTATE zero poll=11 warmed=1 confirmed=1
+[  65140ms] LGSTATE zero poll=12 warmed=1 confirmed=1
+[  65187ms] LGSTATE zero poll=13 warmed=1 confirmed=1
+[  65234ms] LGSTATE zero poll=14 warmed=1 confirmed=1
+[  65281ms] LGSTATE zero poll=15 warmed=1 confirmed=1
+[  65343ms] LGSTATE zero poll=16 warmed=1 confirmed=1
+[  65390ms] LGSTATE zero poll=17 warmed=1 confirmed=1
+[  65437ms] LGSTATE zero poll=18 warmed=1 confirmed=1
+[  65484ms] LGSTATE zero poll=19 warmed=1 confirmed=1
+[  65531ms] LGSTATE zero poll=20 warmed=1 confirmed=1
+[  65593ms] LGSTATE zero poll=21 warmed=1 confirmed=1
+[  65640ms] LGSTATE zero poll=22 warmed=1 confirmed=1
+[  65687ms] LGSTATE zero poll=23 warmed=1 confirmed=1
+[  65734ms] LGSTATE zero poll=24 warmed=1 confirmed=1
+[  65797ms] LGSTATE zero poll=25 warmed=1 confirmed=1
+[  65843ms] LGSTATE zero poll=26 warmed=1 confirmed=1
+[  65890ms] LGSTATE zero poll=27 warmed=1 confirmed=1
+[  65937ms] LGSTATE zero poll=28 warmed=1 confirmed=1
+[  66000ms] LGSTATE zero poll=29 warmed=1 confirmed=1
+[  66047ms] LGSTATE zero poll=30 warmed=1 confirmed=1
+[  66093ms] LGSTATE zero poll=31 warmed=1 confirmed=1
+[  66140ms] LGSTATE zero poll=32 warmed=1 confirmed=1
+[  66187ms] LGSTATE zero poll=33 warmed=1 confirmed=1
+[  66250ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=1 lg_screen=327680  [warmed=1 zero_polls=33 confirmed=1]
+[  66250ms] STATE lg_state returned non-zero (zero_polls=33 confirmed=1)
+[  66250ms] TTS [warm-slot] "Slot 1"
+[  66718ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  71625ms] CHANGE title=1 slot=1 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  71625ms] TTS [nav] "Slot 2"
+[  75984ms] CHANGE title=1 slot=2 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  75984ms] TTS [nav] "Slot 3"
+[  80187ms] CHANGE title=1 slot=3 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  80187ms] TTS [nav] "Slot 4"
+[  84656ms] CHANGE title=1 slot=4 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  84656ms] TTS [nav] "Slot 5"
+[  90422ms] CHANGE title=1 slot=3 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  90422ms] TTS [nav] "Slot 4"
+[  93578ms] CHANGE title=1 slot=2 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  93578ms] TTS [nav] "Slot 3"
+[  96281ms] CHANGE title=1 slot=1 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  96281ms] TTS [nav] "Slot 2"
+[  99422ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=4 lg_screen=196608  [warmed=1 zero_polls=0 confirmed=0]
+[  99422ms] TTS [nav] "Slot 1"
+[ 102672ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=4 lg_screen=393216  [warmed=1 zero_polls=0 confirmed=0]
+[ 102734ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=0 lg_screen=393216  [warmed=1 zero_polls=0 confirmed=0]
+[ 102734ms] LGSTATE zero poll=1 warmed=1 confirmed=0
+[ 102781ms] LGSTATE zero poll=2 warmed=1 confirmed=0
+[ 102828ms] LGSTATE zero poll=3 warmed=1 confirmed=0
+[ 102875ms] LGSTATE zero poll=4 warmed=1 confirmed=0
+[ 102922ms] LGSTATE zero poll=5 warmed=1 confirmed=0
+[ 102922ms] TTS [warm-search] "Searching for saved games"
+[ 102937ms] STATE lg_search_confirmed set
+[ 103000ms] LGSTATE zero poll=6 warmed=1 confirmed=1
+[ 103047ms] LGSTATE zero poll=7 warmed=1 confirmed=1
+[ 103093ms] LGSTATE zero poll=8 warmed=1 confirmed=1
+[ 103140ms] LGSTATE zero poll=9 warmed=1 confirmed=1
+[ 103187ms] LGSTATE zero poll=10 warmed=1 confirmed=1
+[ 103250ms] LGSTATE zero poll=11 warmed=1 confirmed=1
+[ 103297ms] LGSTATE zero poll=12 warmed=1 confirmed=1
+[ 103343ms] LGSTATE zero poll=13 warmed=1 confirmed=1
+[ 103390ms] LGSTATE zero poll=14 warmed=1 confirmed=1
+[ 103453ms] LGSTATE zero poll=15 warmed=1 confirmed=1
+[ 103500ms] LGSTATE zero poll=16 warmed=1 confirmed=1
+[ 103547ms] LGSTATE zero poll=17 warmed=1 confirmed=1
+[ 103593ms] LGSTATE zero poll=18 warmed=1 confirmed=1
+[ 103656ms] LGSTATE zero poll=19 warmed=1 confirmed=1
+[ 103703ms] LGSTATE zero poll=20 warmed=1 confirmed=1
+[ 103750ms] LGSTATE zero poll=21 warmed=1 confirmed=1
+[ 103797ms] LGSTATE zero poll=22 warmed=1 confirmed=1
+[ 103859ms] LGSTATE zero poll=23 warmed=1 confirmed=1
+[ 103906ms] LGSTATE zero poll=24 warmed=1 confirmed=1
+[ 103953ms] LGSTATE zero poll=25 warmed=1 confirmed=1
+[ 104000ms] LGSTATE zero poll=26 warmed=1 confirmed=1
+[ 104062ms] LGSTATE zero poll=27 warmed=1 confirmed=1
+[ 104109ms] LGSTATE zero poll=28 warmed=1 confirmed=1
+[ 104156ms] LGSTATE zero poll=29 warmed=1 confirmed=1
+[ 104203ms] LGSTATE zero poll=30 warmed=1 confirmed=1
+[ 104250ms] LGSTATE zero poll=31 warmed=1 confirmed=1
+[ 104312ms] LGSTATE zero poll=32 warmed=1 confirmed=1
+[ 104359ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=1 lg_screen=393216  [warmed=1 zero_polls=32 confirmed=1]
+[ 104359ms] STATE lg_state returned non-zero (zero_polls=32 confirmed=1)
+[ 104359ms] TTS [warm-slot] "Slot 1"
+[ 104890ms] CHANGE title=1 slot=0 slot_count=7 slot_ready=1 lg_state=4 lg_screen=65536  [warmed=1 zero_polls=0 confirmed=0]
+[ 109234ms] CHANGE title=2 slot=0 slot_count=7 slot_ready=1 lg_state=4 lg_screen=65536  [warmed=1 zero_polls=0 confirmed=0]
+[ 109234ms] TTS [title] "Exit"
+[ 111422ms] CHANGE title=2 slot=0 slot_count=7 slot_ready=1 lg_state=4 lg_screen=14680064  [warmed=1 zero_polls=0 confirmed=0]
+[ 114547ms] CHANGE title=0 slot=0 slot_count=7 slot_ready=1 lg_state=4 lg_screen=14680064  [warmed=1 zero_polls=0 confirmed=0]
+[ 114547ms] TTS [dialog] "Yes"
+[ 116078ms] CHANGE title=0 slot=0 slot_count=7 slot_ready=1 lg_state=4 lg_screen=14745600  [warmed=1 zero_polls=0 confirmed=0]
+[ 116640ms] CHANGE title=0 slot=0 slot_count=7 slot_ready=1 lg_state=4 lg_screen=14811136  [warmed=1 zero_polls=0 confirmed=0]
